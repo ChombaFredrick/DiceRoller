@@ -53,6 +53,7 @@ fun RollerAndImage(modifier: Modifier = Modifier
             4 -> R.drawable.dice_4
             5 -> R.drawable.dice_5
             else -> R.drawable.dice_6
+
         }
         Image(
             painter = painterResource(imageResource),
